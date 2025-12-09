@@ -24,6 +24,15 @@ The system uses a **Chrome extension** connected to a **Spring Boot REST API**, 
 ## 🏗️ System Architecture
 
 ```text
+---
+
+
+## 📸 Project Screenshot
+
+Below is the AI Research Assistant Chrome extension summarizing selected content from a webpage.
+
+![AI Research Assistant Screenshot](./assets/Project.png)
+
 Chrome Extension  ->  Spring Boot Backend  ->  Gemini API
 (selected text)       (REST API service)      (LLM Model)
 
